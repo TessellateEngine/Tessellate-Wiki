@@ -4,7 +4,7 @@ This section documents recipes currently defined in Tessellate's content assets.
 
 ## Oak Planks
 
-<escape>**Output:** 4 Oak Planks</escape>
+**Output:** 4 Oak Planks
 
 | Ingredient | Quantity |
 |---|---:|
