@@ -16,6 +16,7 @@ The tables below are derived from the game's JSON definitions. They describe con
 | Sand | `tessellate:sand` | 0.5 | — | Solid, opaque block |
 | Cobblestone | `tessellate:cobblestone` | 2.0 | 1.0 | Solid, opaque block |
 | Oak Log | `tessellate:oak_log` | 2.0 | 0.0 | Solid, opaque block |
+| Oak Planks | `tessellate:oak_planks` | 2.0 | — | Solid, opaque block |
 | Oak Leaves | `tessellate:leaves` | 0.2 | — | Transparent; configured as solid |
 | Torch | `tessellate:torch` | 0.0 | — | Cross model; emits configured light level 15 |
 
